@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+*.obj
+*.o
+*.elf
+*.bin
+*.map
+*.a
+*.d
+
+# ESP-IDF
+managed_components/
+sdkconfig.old
+# sdkconfig
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
